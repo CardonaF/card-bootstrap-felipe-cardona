@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background-image: url("ChatGPT Image 12 jun 2026, 09_54_41.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.container h1{
+    color: #00ff88;
+    font-weight: 700;
+    text-shadow: 0 0 10px #00ff88;
+    text-align: center;
+}
+
+.Uno{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    transition: .3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(0,255,136,.5);
+}
+
+.card-img-top{
+    height: 300px;
+}
+
+.card-title{
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.card-title2{
+    color: #b3b3b3;
+    margin-bottom: 15px;
+}
+
+.card-text{
+    color: #222121;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card-link{
+    text-decoration: none;
+    color: #00ff88;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.card-link:hover{
+    color: rgb(15, 37, 2);
+    text-shadow: 0 0 10px #00ff88;
+}
